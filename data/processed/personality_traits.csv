@@ -1,0 +1,97 @@
+name,gender,birth_info,rodden,wiki_text,clean_text,traits,trait_openness,trait_conscientiousness,trait_extraversion,trait_agreeableness,trait_neuroticism
+A. A. Gill,Male,"{
+  ""StdTime"": ""19:55 26/06/1954 +01:00"",
+  ""Location"": {
+    ""Name"": ""Edinburgh, United Kingdom"",
+    ""Longitude"": -3.188,
+    ""Latitude"": 55.95
+  }
+}",{'rodden': 'AA'},"Adrian Anthony Gill (28 June 1954 – 10 December 2016) was a British writer, best known for writing about food and travel, and for his work in television. Publications he contributed to included The Sunday Times, he wrote for Vanity Fair, GQ, and Esquire, and also published numerous books.
+After failing to establish himself as an artist, Gill wrote his first piece for Tatler in 1991 and joined The Sunday Times in 1993.
+Known for his sharp wit, and often controversial style, Gill was widely read and won numerous awards for his writing. On his death he was described by one editor as ""a giant among journalists."" His articles were the subject of numerous complaints to the Press Complaints Commission.",adrian anthony gill june december wa british writer best known for writing about food and travel and for his work television publication contributed included the sunday time wrote for vanity fair and esquire and also published numerous book after failing establish himself artist gill wrote his first piece for tatler and joined the sunday time known for his sharp wit and often controversial style gill wa widely read and won numerous,"{'trait_openness': 0.41526789632573996, 'trait_conscientiousness': 0.10838767482962233, 'trait_extraversion': 0.27569241801855593, 'trait_agreeableness': 0.06665803925070536, 'trait_neuroticism': 0.13399397157537649}",0.41526789632573996,0.10838767482962233,0.27569241801855593,0.06665803925070536,0.13399397157537649
+A. J. Antoon,Male,"{
+  ""StdTime"": ""13:55 07/12/1944 -04:00"",
+  ""Location"": {
+    ""Name"": ""Lawrence, MA, United States"",
+    ""Longitude"": -71.162,
+    ""Latitude"": 42.708
+  }
+}",{'rodden': 'AA'},"A. J. Antoon (December 7, 1944 – January 22, 1992) was an American theatre director. He attended the Yale School of Drama. Beginning in 1971, Antoon directed numerous plays at the New York Shakespeare Festival over a period of nearly 20 years. In 1973, Antoon became one of the few directors to have been nominated for two Tony Awards in the same category in the same year. In addition to winning the Tony Award with one of his nominations, Antoon was also the winner of a Drama Desk Award, a New York Drama Critics' Circle Award, and an Obie Award. His career lasted until 1991; he died less than a year later from AIDS-related lymphoma.",antoon december january wa american theatre director attended the yale school drama beginning antoon directed numerous play the new york shakespeare festival over period nearly year antoon became one the few director have been nominated for two tony,"{'trait_openness': 0.33685326618696415, 'trait_conscientiousness': 0.1935925617792671, 'trait_extraversion': 0.24718213864465405, 'trait_agreeableness': 0.1232679856208146, 'trait_neuroticism': 0.0991040477683001}",0.33685326618696415,0.1935925617792671,0.24718213864465405,0.1232679856208146,0.0991040477683001
+A. J. Cronin,Male,"{
+  ""StdTime"": ""03:45 19/07/1896 +00:00"",
+  ""Location"": {
+    ""Name"": ""Cardross, Dumbarton, United Kingdom"",
+    ""Longitude"": -4.653,
+    ""Latitude"": 55.963
+  }
+}",{'rodden': 'AA'},"Archibald Joseph Cronin (Cronogue) (19 July 1896 – 6 January 1981) was a Scottish physician and novelist. His best-known novel is The Citadel (1937), about a Scottish physician who serves in a Welsh mining village before achieving success in London, where he becomes disillusioned about the venality and incompetence of some doctors. Cronin knew both areas, as a medical inspector of mines and as a physician in Harley Street. The book exposed unfairness and malpractice in British medicine and helped to inspire the National Health Service.
+The Stars Look Down, set in the North East of England, is another of his best-selling novels inspired by his work among miners. Both novels have been filmed, as have Hatter's Castle, The Keys of the Kingdom and The Green Years. His 1935 novella Country Doctor inspired a long-running BBC radio and TV series, Dr. Finlay's Casebook (1962–1971), set in the 1920s. There was a follow-up series in 1993–1996.",archibald joseph cronin cronogue july january wa scottish physician and novelist his best known novel the citadel about scottish physician who serf welsh mining village before achieving success london where becomes disillusioned about the venality and incompetence some doctor cronin knew both area medical inspector mine and physician harley street the book exposed unfairness and malpractice british medicine and helped inspire the national health service the star look down set the north east england another his best selling novel inspired his work among miner both novel have been filmed have hatter castle the key the kingdom and the green year his novella country doctor inspired long running bbc radio and series finlay casebook set the there wa follow series,"{'trait_openness': 0.32132106640137204, 'trait_conscientiousness': 0.15445497637180944, 'trait_extraversion': 0.19016585297849162, 'trait_agreeableness': 0.11837440398871227, 'trait_neuroticism': 0.2156837002596147}",0.32132106640137204,0.15445497637180944,0.19016585297849162,0.11837440398871227,0.2156837002596147
+A. J. Foyt,Male,"{
+  ""StdTime"": ""01:25 16/01/1935 -06:00"",
+  ""Location"": {
+    ""Name"": ""Houston, TX, United States"",
+    ""Longitude"": -95.37,
+    ""Latitude"": 29.761
+  }
+}",{'rodden': 'AA'},"Anthony Joseph Foyt Jr. (born January 16, 1935) is an American former racing driver who competed in numerous disciplines of motorsport. He is best known for his open wheel racing career, and for becoming the first four-time winner of the Indianapolis 500. He holds the most American National Championship titles in history, winning seven.
+Foyt competed in United States Automobile Club (USAC) Championship cars, sprint cars and midget cars. He raced stock cars in NASCAR and USAC. He won several major sports car racing events. He holds the USAC career wins record with 159 victories, and the Indy car racing career wins record with 67.
+Foyt is the only driver to have won the Indianapolis 500, the 24 Hours of Le Mans, the Daytona 500, and the 24 Hours of Daytona. In the NASCAR stock car circuit, Foyt won seven times, including the 1964 Firecracker 400 and the 1972 Daytona 500. He survived three major crashes that caused serious injuries and narrowly escaped a fourth. Foyt's success has led to induction into numerous motorsports halls of fame.
+In the mid-1960s, Foyt became a team owner, fielding cars for himself and other drivers. Since retiring from active race driving, he has owned A. J. Foyt Enterprises, which has fielded teams in CART, the IndyCar Series, and NASCAR.",anthony joseph foyt born january american former racing driver who competed numerous discipline motorsport best known for his open wheel racing career and for becoming the first four time winner the indianapolis hold the most american national championship title history winning seven foyt competed united state automobile club usac championship car sprint car and midget car raced stock car nascar and usac won several major sport car racing event hold the usac career win record with victory and the indy car racing career win record with foyt the only driver have won the indianapolis the hour man the daytona and the hour daytona the nascar stock car circuit foyt won seven time including the firecracker and the daytona survived three major crash that caused serious injury and narrowly escaped fourth foyt success ha led induction into numerous motorsports hall fame the mid foyt became team owner fielding car for himself and other driver since retiring from active race driving ha owned foyt enterprise which ha fielded team cart the indycar series and nascar,"{'trait_openness': 0.24552053718077294, 'trait_conscientiousness': 0.22260900064683056, 'trait_extraversion': 0.24107713371962938, 'trait_agreeableness': 0.16300426124983083, 'trait_neuroticism': 0.1277890672029363}",0.24552053718077294,0.22260900064683056,0.24107713371962938,0.16300426124983083,0.1277890672029363
+Aaron Eckhart,Male,"{
+  ""StdTime"": ""18:50 12/03/1968 -08:00"",
+  ""Location"": {
+    ""Name"": ""Palo Alto, CA, United States"",
+    ""Longitude"": -122.16,
+    ""Latitude"": 37.445
+  }
+}",{'rodden': 'AA'},"Aaron Edward Eckhart (born March 12, 1968) is an American actor. Born in Cupertino, California, Eckhart moved to the United Kingdom at an early age. He began his acting career by performing in school plays, before moving to Australia for his high school senior year. He left high school without graduating, but earned a diploma through a professional education course, and then graduated from Brigham Young University (BYU) in Provo, Utah, in 1994 with a Bachelor of Fine Arts  degree in film.
+As an undergraduate at BYU, Eckhart met director and writer Neil LaBute, who cast Eckhart in several of LaBute's original plays. Five years later Eckhart made a debut as an unctuous, sociopathic womanizer in LaBute's black comedy film In the Company of Men (1997), followed by appearances in three more of the director's films.
+Eckhart gained wide recognition as George in Erin Brockovich (2000), and, in 2006, he received a Golden Globe nomination for his portrayal of Nick Naylor in Thank You for Smoking. In 2008 he played a major role in Christopher Nolan's blockbuster Batman film The Dark Knight as District Attorney Harvey Dent / Two-Face.
+He went on to appear in Love Happens, Rabbit Hole, Battle: Los Angeles, The Rum Diary, Olympus Has Fallen and its sequel, I, Frankenstein, Sully, and Midway.",aaron edward eckhart born march american actor born cupertino california eckhart moved the united kingdom early age began his acting career performing school play before moving australia for his high school senior year left high school without graduating but earned diploma through professional education course and then graduated from brigham young university byu provo utah with bachelor fine art degree film undergraduate byu eckhart met director and writer neil labute who cast eckhart several labute original play five year later eckhart made debut unctuous sociopathic womanizer labute black comedy film the company men followed appearance three more the director film eckhart gained wide recognition george erin brockovich and received golden globe nomination for his portrayal nick naylor thank you for smoking played major role christopher nolan blockbuster batman film the dark knight district attorney harvey dent two face went appear love happens rabbit hole battle los angeles the rum diary olympus ha fallen and it sequel frankenstein sully and midway,"{'trait_openness': 0.33766180837301213, 'trait_conscientiousness': 0.14478945426541381, 'trait_extraversion': 0.2670120699314483, 'trait_agreeableness': 0.06260038590580914, 'trait_neuroticism': 0.18793628152431663}",0.33766180837301213,0.14478945426541381,0.2670120699314483,0.06260038590580914,0.18793628152431663
+Aaron Pryor,Male,"{
+  ""StdTime"": ""09:41 20/10/1955 -04:00"",
+  ""Location"": {
+    ""Name"": ""Cincinnati, OH, United States"",
+    ""Longitude"": -84.514,
+    ""Latitude"": 39.104
+  }
+}",{'rodden': 'AA'},"Aaron Pryor (October 20, 1955 – October 9, 2016) was an American professional boxer who competed from 1976 to 1990. He was a two-time light welterweight world champion, having held the WBA title from 1980 to 1983, and the IBF title from 1984 to 1985. Additionally, he held the  Ring magazine title from 1980 to 1983, and the lineal title from 1983 to 1986.
+In 1982, the Boxing Writers Association of America named Pryor as their Fighter of the Year. Pryor was inducted into the International Boxing Hall of Fame in 1996, and in 1999 was voted by the Associated Press as the world's best light welterweight of the 20th century. In 2002, he was ranked as the 35th greatest boxer of the past 80 years by The Ring.",aaron pryor october october wa american professional boxer who competed from wa two time light welterweight world champion having held the wba title from and the ibf title from additionally held the ring magazine title from and the lineal title from the boxing writer association america named pryor their fighter the year pryor wa inducted into the international boxing hall fame and wa voted the associated press the world best light welterweight the century wa ranked the greatest boxer the past year the ring,"{'trait_openness': 0.23899304292696033, 'trait_conscientiousness': 0.22542603412712373, 'trait_extraversion': 0.29724233590878474, 'trait_agreeableness': 0.14156313383466754, 'trait_neuroticism': 0.09677545320246363}",0.23899304292696033,0.22542603412712373,0.29724233590878474,0.14156313383466754,0.09677545320246363
+Aaron Spelling,Male,"{
+  ""StdTime"": ""12:30 22/04/1923 -06:00"",
+  ""Location"": {
+    ""Name"": ""Dallas, TX, United States"",
+    ""Longitude"": -96.796,
+    ""Latitude"": 32.778
+  }
+}",{'rodden': 'AA'},"Aaron Spelling (April 22, 1923 – June 23, 2006) was an American film and television producer and occasional actor. His productions included the television series Family (1976–1980); Charlie's Angels (1976–1981); The Love Boat (1977–1986); Hart to Hart (1979–1984); Dynasty (1981–1989); Beverly Hills, 90210 (1990–2000); Melrose Place (1992–1999); 7th Heaven (1996–2007); and Charmed (1998–2006). He also served as producer of The Mod Squad (1968–1973), The Rookies (1972–1976) and Sunset Beach (1997–1999).
+Through his production company Spelling Television, Spelling holds the record as the most prolific television producer in American television history, with 218 producer and executive producer credits. Forbes ranked him the 11th-highest-earning deceased celebrity in 2009.",aaron spelling april june wa american film and television producer and occasional actor his production included the television series family charlie angel the love boat hart hart dynasty beverly hill melrose place heaven and charmed also served producer the mod squad the rookie and sunset beach through his production company spelling television spelling hold the record the most prolific television producer american television history with producer and executive producer credit forbes ranked him the highest earning deceased celebrity,"{'trait_openness': 0.27816690589159676, 'trait_conscientiousness': 0.17700952705663797, 'trait_extraversion': 0.23155492183344287, 'trait_agreeableness': 0.16672445866436594, 'trait_neuroticism': 0.14654418655395643}",0.27816690589159676,0.17700952705663797,0.23155492183344287,0.16672445866436594,0.14654418655395643
+Aaron Stanford,Male,"{
+  ""StdTime"": ""20:43 27/12/1976 -05:00"",
+  ""Location"": {
+    ""Name"": ""Westford, MA, United States"",
+    ""Longitude"": -71.44,
+    ""Latitude"": 42.581
+  }
+}",{'rodden': 'AA'},"Aaron Stanford (born December 27, 1976) is an American actor known for his roles as Pyro in the X-Men films X2 (2003), X-Men: The Last Stand (2006) and Deadpool & Wolverine (2024), and Doug in the remake of The Hills Have Eyes (2006). On television, he also starred as Birkhoff in Nikita (2010–2013) and as James Cole in 12 Monkeys (2015–2018), based on the 1995 film of the same name.",aaron stanford born december american actor known for his role pyro the men film men the last stand and deadpool wolverine and doug the remake the hill have eye television also starred birkhoff nikita and james cole monkey based the film the same name,"{'trait_openness': 0.30461372890376476, 'trait_conscientiousness': 0.15552259456685427, 'trait_extraversion': 0.2673332922073515, 'trait_agreeableness': 0.11820416299917307, 'trait_neuroticism': 0.15432622132285628}",0.30461372890376476,0.15552259456685427,0.2673332922073515,0.11820416299917307,0.15432622132285628
+Abbé Pierre,Male,"{
+  ""StdTime"": ""11:00 05/08/1912 +00:00"",
+  ""Location"": {
+    ""Name"": ""Lyon, France"",
+    ""Longitude"": 4.834,
+    ""Latitude"": 45.767
+  }
+}",{'rodden': 'AA'},"Abbé Pierre  (born Henri Marie Joseph Grouès; 5 August 1912 – 22 January 2007) was a French Catholic priest. He was a member of the Resistance during World War II and deputy of the Popular Republican Movement. In 1949, he founded the Emmaus movement, with the goal of helping poor and homeless people. For several decades, he was one of the most popular public figures in France. Allegations of sexual abuse of at least 57 women, as well as several underage girls, emerged in 2024 and 2025.",abb pierre born henri marie joseph grou august january wa french catholic priest wa member the resistance during world war and deputy the popular republican movement founded the emmaus movement with the goal helping poor and homeless people for several decade wa one the most popular public figure france allegation sexual abuse least woman well several underage girl emerged and,"{'trait_openness': 0.1420200858029093, 'trait_conscientiousness': 0.15415377859157928, 'trait_extraversion': 0.24647970055054622, 'trait_agreeableness': 0.13611304611530797, 'trait_neuroticism': 0.32123338893965725}",0.1420200858029093,0.15415377859157928,0.24647970055054622,0.13611304611530797,0.32123338893965725
+Abdon Alinovi,Male,"{
+  ""StdTime"": ""03:30 06/05/1923 +01:00"",
+  ""Location"": {
+    ""Name"": ""Eboli, Italy"",
+    ""Longitude"": 15.059,
+    ""Latitude"": 40.615
+  }
+}",{'rodden': 'AA'},"Abdon Alinovi (6 May 1923 – 15 February 2018) was an Italian politician.
+Alinovi was born in Eboli on 6 May 1923. He moved to Naples and became active in the Italian Communist Party. In 1976, Alinovi sat in the Chamber of Deputies, representing Naples until 1992. He later joined the Democrats of the Left and served as the party's Naples chapter president.
+Alinovi died in Naples at the age of 94 on 15 February 2018.
+
+
+== References ==",abdon alinovi may february wa italian politician alinovi wa born eboli may moved naples and became active the italian communist party alinovi sat the chamber deputy representing naples until later joined the democrat the left and served the party naples chapter president alinovi died naples the age february,"{'trait_openness': 0.20245403540565612, 'trait_conscientiousness': 0.16910767453976902, 'trait_extraversion': 0.21881177065695823, 'trait_agreeableness': 0.1238324602748132, 'trait_neuroticism': 0.2857940591228035}",0.20245403540565612,0.16910767453976902,0.21881177065695823,0.1238324602748132,0.2857940591228035
